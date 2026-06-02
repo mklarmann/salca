@@ -1,0 +1,16 @@
+name: salca
+channels:
+  - conda-forge
+dependencies:
+  - spyder
+  - python=3.9
+  - pip-system-certs
+  - et-xmlfile
+  - pyodbc
+  - sqlalchemy
+  - matplotlib
+  - openpyxl
+  - lxml
+  - numpy=1.26.4
+  - xlsxwriter
+  - pandas==1.2.4
