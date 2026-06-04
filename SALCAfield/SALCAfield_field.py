@@ -827,7 +827,7 @@ ef_uan_kgNH3_NpkgN = (interpolation_factor*list_low_pH_kgNH3_NpkgN[5]
 ef_dap_kgNH3_NpkgN = (interpolation_factor*list_low_pH_kgNH3_NpkgN[6]
                       + (1-interpolation_factor)*list_high_pH_kgNH3_NpkgN[6])
 ef_nk_kgNH3_NpkgN = (interpolation_factor*list_low_pH_kgNH3_NpkgN[8]
-                     + (1-interpolation_factor)*list_high_pH_kgNH3_NpkgN[7])
+                     + (1-interpolation_factor)*list_high_pH_kgNH3_NpkgN[8])
 ef_npk_kgNH3_NpkgN = (interpolation_factor*list_low_pH_kgNH3_NpkgN[9]
                       + (1-interpolation_factor)*list_high_pH_kgNH3_NpkgN[9])
 ef_mean_kgNH3_NpkgN = np.mean(interpolation_factor*list_low_pH_kgNH3_NpkgN
