@@ -882,7 +882,7 @@ animal._ms_os_in_liq = ((1 - animal._ms_past_drylot)
 # Fraction of organic substance in solid manure storage total.
 animal._ms_os_in_solid = 1 - animal._ms_past_drylot - animal._ms_os_in_liq
 
-if animal.animal_class in ['Dairy cows', ' Dairy cows, tied housing',
+if animal.animal_class in ['Dairy cows', 'Dairy cows, tied housing',
                            'Other cattle',
                            'Fattening pigs', 'Sows'
                            ]:
@@ -1287,7 +1287,7 @@ else:
 # %% N emissions on pasture =====================================================
 # NOx emission
 e_nox_past = (animal._nex_past * tab_pars['Value']['nox_past'])
-if animal.animal_class in ['Dairy cows', ' Dairy cows, tied housing',
+if animal.animal_class in ['Dairy cows', 'Dairy cows, tied housing',
                            'Other cattle']:
     # NH3 emission depends on the season
     e_nh3_past = (animal._nex_past
@@ -1427,7 +1427,7 @@ e_nh3_yard = (animal._nex_yard
               )
 e_nox_yard = animal._nex_yard * tab_pars['Value']['nox_past']
 
-if animal.animal_class in ['Dairy cows', ' Dairy cows, tied housing',
+if animal.animal_class in ['Dairy cows', 'Dairy cows, tied housing',
                            'Other cattle']:
     # different EFs for liquid and solid manure
     e_n2o_yard = animal._nex_yard * (animal._n_excret_housing_yard_liq
@@ -1565,7 +1565,7 @@ check_n_manstor_sol = (Nstor_sol
                        - e_nman_sol)
 # P, K and OS are not distributed between liquid and solid in the same proportions
 # The distribution is therefore corrected by corr_P/K/OS_...
-if animal.animal_class in ['Dairy cows', ' Dairy cows, tied housing',
+if animal.animal_class in ['Dairy cows', 'Dairy cows, tied housing',
                            'Other cattle', 'Sheep', 'Goats', 'Other ruminants', 'Horses (and mules, asses)']:
     manure_P_liq = (animal.excreted_P*min(1, animal._man_l_stor_frac1*tab_pars['Value']['corr_P_cattle'])
                     + animal._le_straw_P_in)
@@ -1602,7 +1602,7 @@ manure_K2O_sol = manure_K_sol * tab_pars['Value']['k2k20']
 manure_HM_liq = {}
 manure_HM_sol = {}
 for metal in metals:  # HM flows [mg]
-    if animal.animal_class in ['Dairy cows', ' Dairy cows, tied housing',
+    if animal.animal_class in ['Dairy cows', 'Dairy cows, tied housing',
                                'Other cattle', 'Sheep', 'Goats', 'Other ruminants', 'Horses (and mules, asses)']:
         manure_HM_liq[metal] = \
                          (animal.excreted_HM[metal]*min(1, animal._man_l_stor_frac1*tab_pars['Value']['corr_OS_cattle'])
