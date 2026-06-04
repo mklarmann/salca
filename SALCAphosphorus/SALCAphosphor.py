@@ -102,7 +102,7 @@ def waterRegimeCode(soil_depth_cm, soil_waterRegime):
              'v': [0, 50],
              'x': [0, 30]}.get(watRegSel[0])
 
-    if watRegSel[0] == ' z':
+    if watRegSel[0] == 'z':
         waterRegCode = 'z'
     else:
         ind = searchintervals(bound, soil_depth_cm)
