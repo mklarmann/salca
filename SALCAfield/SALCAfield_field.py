@@ -858,7 +858,7 @@ if fert_kgN != 0:
     # calculate loss rate through NH3, N2O (only direct) and NOx
     loss_rate_N_frac = (e_fert_kg_NH3_N+e_direct_kgN2O_N+e_fert_kgNOx_N) / \
         fert_kgN  # [kg N/kg N]
-    min(1.0, loss_rate_N_frac)  # cannot be >1
+    loss_rate_N_frac = min(1.0, loss_rate_N_frac)  # cannot be >1
 else:
     loss_rate_N_frac = 0  # [kg N/kg N]
 
@@ -867,7 +867,7 @@ if fert_kgTAN != 0:
     # calculate loss rate through NH3, N2O and NOx
     loss_rate_TAN_frac = (e_fert_kg_NH3_N+e_direct_kgN2O_N+e_fert_kgNOx_N) / \
         fert_kgTAN  # [kg TAN/kg TAN]
-    min(1.0, loss_rate_TAN_frac)  # cannot be >1
+    loss_rate_TAN_frac = min(1.0, loss_rate_TAN_frac)  # cannot be >1
 else:
     loss_rate_TAN_frac = 0  # [kg TAN/kg TAN]
 
